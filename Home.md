@@ -30,8 +30,8 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <p>some installation directions</p>
 <p>&nbsp;</p>
 
-<h1 id="icredits">Credits</h1>
-<p>some installation directions</p>
+<h1 id="credits">Credits</h1>
+<p>Kudos to our instructor </p>
 <p>some installation directions</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
