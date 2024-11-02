@@ -11,17 +11,53 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 <h1 id="installation">Installation</h1>
 <p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
 <p>&nbsp;</p>
 
 <h1 id="icontributing">Contributing</h1>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
 <p>some installation directions</p>
 <p>&nbsp;</p>
 
 <h1 id="icredits">Credits</h1>
 <p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
 <p>&nbsp;</p>
 
 <h1 id="license">License</h1>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
+<p>some installation directions</p>
 <p>some installation directions</p>
 <p>&nbsp;</p>
 
