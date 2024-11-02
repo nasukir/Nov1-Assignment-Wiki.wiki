@@ -23,8 +23,8 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <p>Fork the Repository</p>
 <p>Start by forking the repository to your GitHub account</p>
 
-Clone Your Fork
-Clone your forked repository to your local machine: </p>
+<p>Clone Your Fork</p>
+<p>Clone your forked repository to your local machine: </p>
 
 <p>&nbsp;</p>
 
