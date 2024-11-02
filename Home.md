@@ -44,15 +44,12 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <p>&nbsp;</p>
 
 <h1 id="license">License</h1>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
+<p>This project is licensed under the MIT License. By contributing to this project, you agree that your contributions will also fall under this license.
+
+MIT License Summary
+Permissions: Allows use, modification, distribution, and private use.
+Limitations: The software is provided "as-is," without warranty of any kind.
+Conditions: Include a copy of the original license and copyright notice with any substantial portions of the software.</p>
+
 <p>&nbsp;</p>
 
