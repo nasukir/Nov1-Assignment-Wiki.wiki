@@ -31,16 +31,17 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <p>&nbsp;</p>
 
 <h1 id="credits">Credits</h1>
-<p>Kudos to our instructor </p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
+<p>Kudos to our instructors for their invaluable guidance and support throughout this project. Special thanks to everyone who contributed:
+
+Instructors: For their mentorship and expertise in web development.
+Contributors: To all team members and contributors for their collaboration and hard work.
+Libraries & Resources: This project leverages the following libraries and tools:
+React: For building the user interface.
+Node.js: For backend functionality and development tools.
+Bootstrap: For styling and layout structure.
+GitHub: For version control and project management.
+Thank you to everyone who made this project possible!</p>
+
 <p>&nbsp;</p>
 
 <h1 id="license">License</h1>
