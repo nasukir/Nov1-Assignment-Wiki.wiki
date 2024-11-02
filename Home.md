@@ -18,7 +18,7 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <p>&nbsp;</p>
 
 <h1 id="icontributing">Contributing</h1>
-<p>some installation directions</p>
+<p>A two-year experience in html/css</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
