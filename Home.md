@@ -19,15 +19,13 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 <h1 id="contributing">Contributing</h1>
 <p>A two-year experience in html/css</p>
-<p>steps for contributors to set up the project </p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
+<p>Steps for Contributors to Set Up the Project
+Fork the Repository
+Start by forking the repository to your GitHub account.
+
+Clone Your Fork
+Clone your forked repository to your local machine: </p>
+
 <p>&nbsp;</p>
 
 <h1 id="credits">Credits</h1>
