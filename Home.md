@@ -12,14 +12,9 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <h1 id="installation">Installation</h1>
 <p>1. Clone my repo.</p>
 <p>2. Add the steps and procedures.</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
-<p>some installation directions</p>
+<p>3. Submit and upload.</p>
+<p>4. Download it and explore.</p>
+<p>5. Test for bugs, scan for malwares.</p>
 <p>&nbsp;</p>
 
 <h1 id="icontributing">Contributing</h1>
