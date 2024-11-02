@@ -4,9 +4,9 @@
 This is the wiki portion of my 3rd assignment for the VCC course in October 2024.
 
 # Table of Contents
-<a href="#installation">Installation</a>
-<a href="#contributing0">Contributing</a>
-<a href="#credits">Credits</a>
+<a href="#installation">Installation</a> <br>
+<a href="#contributing0">Contributing</a> <br>
+<a href="#credits">Credits</a> <br>
 <a href="#license">License</a>
 
 <h1 id="installation">Installation</h1>
