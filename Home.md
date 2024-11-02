@@ -19,9 +19,9 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 <h1 id="contributing">Contributing</h1>
 <p>A two-year experience in html/css</p>
-<p>Steps for Contributors to Set Up the Project
-Fork the Repository
-Start by forking the repository to your GitHub account.
+<p>Steps for Contributors to Set Up the Project</p>
+<p>Fork the Repository</p>
+<p>Start by forking the repository to your GitHub account</p>
 
 Clone Your Fork
 Clone your forked repository to your local machine: </p>
