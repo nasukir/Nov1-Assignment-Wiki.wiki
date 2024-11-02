@@ -10,7 +10,7 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <a href="#license">License</a>
 
 <h1 id="installation">Installation</h1>
-<p>some installation directions</p>
+<p>1. Clone my repo.</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
