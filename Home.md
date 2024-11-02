@@ -17,9 +17,9 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 <p>5. Test for bugs, scan for malwares.</p>
 <p>&nbsp;</p>
 
-<h1 id="icontributing">Contributing</h1>
+<h1 id="contributing">Contributing</h1>
 <p>A two-year experience in html/css</p>
-<p>some installation directions</p>
+<p>steps for contributors to set up the project </p>
 <p>some installation directions</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
