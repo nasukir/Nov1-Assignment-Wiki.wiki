@@ -11,7 +11,7 @@ This is the wiki portion of my 3rd assignment for the VCC course in October 2024
 
 <h1 id="installation">Installation</h1>
 <p>1. Clone my repo.</p>
-<p>some installation directions</p>
+<p>2. Add the steps and procedures.</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
 <p>some installation directions</p>
